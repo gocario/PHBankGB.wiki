@@ -23,16 +23,16 @@
 | 0028 | 4 | Item data offset |
 | 002C | 4 |  |
 | 0030 | 208 |  |
-| 0100 | 1762 | [Pokémon list](#BankGB-Pokémon-List) (32) 1 |
+| 0100 | 1762 | [Pokémon list (32)](#bankgb-pokémon-list-32) 1 |
 | ... | ... | ... |
-| 83C6 | 1762 | [Pokémon list](#BankGB-Pokémon-List) (32) 20 |
+| 83C6 | 1762 | [Pokémon list (32)](#bankgb-pokémon-list-32) 20 |
 | 8AA8 | 14 | Box 1 name |
 | ... | ... | ... |
 | 8BB2 | 14 | Box 20 name |
-| 8BC0 | 402 | [Item list](#BankGB-Pokémon-List) (200) |
+| 8BC0 | 402 | [Item list (200)](#bankgb-item-list-200) |
 | 8D52 | 174 |  |
 
-## BankGB [Pokémon list (32)](Game-\(Boy\)-File-Format#Pokémon-List)
+## BankGB [Pokémon list (32)](Game-\(Boy\)-File-Format#pokémon-list)
 
 | Offset (hex) | Size | Description |
 |-------------:|------|-------------|
@@ -42,7 +42,7 @@
 | 0422 | 352 | OT Names |
 | 0582 | 352 | Nicknames |
 
-## BankGB [Item list (200)](Game-\(Boy\)-File-Format#Item-List)
+## BankGB [Item list (200)](Game-\(Boy\)-File-Format#item-list)
 
 | Offset (hex) | Size | Description |
 |-------------:|------|-------------|
