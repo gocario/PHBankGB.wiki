@@ -1,3 +1,5 @@
+## BankGB
+
 | Offset (hex) | Size | Description |
 |-------------:|------|-------------|
 | 0000 | 4 | Magic (BKGB) |
@@ -21,35 +23,30 @@
 | 0028 | 4 | Item data offset |
 | 002C | 4 |  |
 | 0030 | 208 |  |
-| 0100 | 1762 | Pokémon list (32) 1 |
+| 0100 | 1762 | [Pokémon list](#BankGB-Pokémon-List) (32) 1 |
 | ... | ... | ... |
-| 83C6 | 1762 | Pokémon list (32) 20 |
+| 83C6 | 1762 | [Pokémon list](#BankGB-Pokémon-List) (32) 20 |
 | 8AA8 | 14 | Box 1 name |
 | ... | ... | ... |
 | 8BB2 | 14 | Box 20 name |
-| 8BC0 | 402 | Item list (200) |
+| 8BC0 | 402 | [Item list](#BankGB-Pokémon-List) (200) |
 | 8D52 | 174 |  |
 
-# Pokémon list
+## BankGB [Pokémon list (32)](Game-\(Boy\)-File-Format)
 
 | Offset (hex) | Size | Description |
 |-------------:|------|-------------|
 | 0000 | 1 | Count |
-| 0001 | Capacity + 1 | Species |
-| .... | Capacity * Pkx size | Pokémon structures |
-| .... | Capacity * Name size | OT Names |
-| .... | Capacity * Name size | Nicknames |
+| 0001 | 33 | Species |
+| 0022 | 1024 | Pokémon structures |
+| 0422 | 352 | OT Names |
+| 0582 | 352 | Nicknames |
 
-# Item list
+## BankGB [Item list (200)](Game-\(Boy\)-File-Format)
 
 | Offset (hex) | Size | Description |
 |-------------:|------|-------------|
 | 0000 | 1 | Count |
-| 0001 | Capacity * 2 | Item structures |
-| .... | Terminator |
-
-| Offset (hex) | Size | Description |
-|-------------:|------|-------------|
-| 0000 | 1 | Item identifier |
-| 0001 | 1 | Item count |
+| 0001 | 400 | Item structures |
+| 0191 | 1 | Terminator |
 
