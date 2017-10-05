@@ -32,7 +32,7 @@
 | 8BC0 | 402 | [Item list](#BankGB-Pokémon-List) (200) |
 | 8D52 | 174 |  |
 
-## BankGB [Pokémon list (32)](Game-\(Boy\)-File-Format)
+## BankGB [Pokémon list (32)](Game-\(Boy\)-File-Format#Pokémon-List)
 
 | Offset (hex) | Size | Description |
 |-------------:|------|-------------|
@@ -42,7 +42,7 @@
 | 0422 | 352 | OT Names |
 | 0582 | 352 | Nicknames |
 
-## BankGB [Item list (200)](Game-\(Boy\)-File-Format)
+## BankGB [Item list (200)](Game-\(Boy\)-File-Format#Item-List)
 
 | Offset (hex) | Size | Description |
 |-------------:|------|-------------|
