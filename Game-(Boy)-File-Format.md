@@ -14,7 +14,7 @@
 |-------------:|------|-------------|
 | 0000 | 1 | Count |
 | 0001 | Capacity * 2 | Item structures |
-| .... | Terminator |
+| .... | 1 | Terminator |
 
 | Offset (hex) | Size | Description |
 |-------------:|------|-------------|
