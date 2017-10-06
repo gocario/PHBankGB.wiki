@@ -26,9 +26,10 @@
 | 0100 | 1762 | [Pokémon list (32)](#bankgb-pokémon-list-32) 1 |
 | ... | ... | ... |
 | 83C6 | 1762 | [Pokémon list (32)](#bankgb-pokémon-list-32) 20 |
-| 8AA8 | 14 | Box 1 name |
+| 8AA8 | 9 | Box 1 name |
 | ... | ... | ... |
-| 8BB2 | 14 | Box 20 name |
+| 8B53 | 9 | Box 20 name |
+| 8B5C | 100 |  |
 | 8BC0 | 402 | [Item list (200)](#bankgb-item-list-200) |
 | 8D52 | 174 |  |
 
