@@ -3,8 +3,8 @@
 | Offset (hex) | Size | Description |
 |-------------:|------|-------------|
 | 0000 | 4 | Magic (BKGB) |
-| 0004 | 4 | Version |
-| 0008 | 4 |  |
+| 0004 | 4 |  |
+| 0008 | 4 | Version |
 | 000C | 4 | Bank file size |
 | 0010 | 4 |  |
 | 0014 | 1 | Generation |
